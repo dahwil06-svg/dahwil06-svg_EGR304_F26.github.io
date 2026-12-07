@@ -96,3 +96,8 @@ title: Component Selection Example
 
 **Rationale:** Its most suitable for this projects need. The light sensor portion will not need more than 9V to operate and it has an appropiate amount for max current. 
  
+**Summary Table:**
+| Final Choice                              | Explanation                                                      |
+| ----------------------------------------- | ---------------------------------------------------------------- |
+|PDV-P8103, photo resistor ![](lightsensor.png)| needed a through hole component for easier application and meets the same needs as the other light sensors listed|
+|WSU120-0700 AC DC, adapter ![](plugin2.png)   | meets the 9 volts needed to power the circuit|  
