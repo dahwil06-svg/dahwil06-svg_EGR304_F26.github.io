@@ -27,7 +27,7 @@ for<br>
 
 
 ### My Contribution
-*The light sensor portion was mm contribution. My board communicated with my teammates main board to make the dorm hub lighting adjustable
+* The light sensor portion was mm contribution. My board communicated with my teammates main board to make the dorm hub lighting adjustable
 
 To review the details listed of the material used to construct the subsection, you can review it in the ["BOM"](https://embedded-systems-design.github.io/EGR304DataSheetTemplate/03-BOM/BOM/) section of the datasheet.
 
