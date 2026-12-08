@@ -14,6 +14,14 @@ This is the PCB design to support the ambient light sensor portion of the the te
 
 **Figure 02:** This shows the back light sensor PCB Design
 
+![Front real PCB](IMG_2093.png)
+
+ **Figure 03:** Front of the PCB before population
+
+ ![Front populated PCB](IMG_2095.png)
+ 
+ **Figure 04:** Front of PCB after population
+
 
 ## Resources
 
