@@ -100,5 +100,5 @@ title: Component Selection Example
 
 | Final Choice                              | Explanation                                                      |
 | ----------------------------------------- | ---------------------------------------------------------------- |
-|PDV-P8103, photo resistor ![](lightsensor.png)| needed a through hole component for easier application and meets the same needs as the other light sensors listed|
-|WSU120-0700 AC DC, adapter ![](plugin2.png)   | meets the 9 volts needed to power the circuit|  
+|PDV-P8103, photo resistor <br> <img src="lightsensor.png" width="250">| needed a through hole component for easier application and meets the same needs as the other light sensors listed|
+|WSU120-0700 AC DC, adapter <br> <img src="plugin2.png" width="250">   | Provides sufficient voltage to meet the circuits 9V requirement|  
