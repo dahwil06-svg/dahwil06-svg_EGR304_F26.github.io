@@ -95,10 +95,10 @@ title: Component Selection Example
 **Choice:** Option 2: WSU120-0700 AC DC, adapter
 
 **Rationale:** Its most suitable for this projects need. The light sensor portion will not need more than 9V to operate and it has an appropiate amount for max current. 
- 
+
 **Summary Table:**
 
 | Final Choice | Explanation |
 | --- | --- |
-| PDV-P8103, photo resistor <br> <img src="https://raw.githubusercontent.com/dahwil06-svg/dahwil06-svg_EGR304_F26.github.io/main/docs/02-Component-Selection/lightsensor.png" width="250"> | Needed a through-hole component for easier application and meets the same needs as the other light sensors listed |
-| WSU120-0700 AC/DC adapter <br> <img src="https://raw.githubusercontent.com/dahwil06-svg/dahwil06-svg_EGR304_F26.github.io/main/docs/02-Component-Selection/plugin2.png" width="250"> | Provides sufficient voltage to meet the circuit's 9 V requirement |
+| PDV-P8103, photo resistor <br> ![](lightsensor.png) | Needed a through-hole component for easier application and meets the same needs as the other light sensors listed |
+| WSU120-0700 AC/DC adapter <br> ![](plugin2.png) | Provides sufficient voltage to meet the circuit's 9 V requirement |
