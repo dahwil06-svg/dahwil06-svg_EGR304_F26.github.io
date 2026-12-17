@@ -98,7 +98,7 @@ title: Component Selection Example
  
 **Summary Table:**
 
-| Final Choice                              | Explanation                                                      |
-| ----------------------------------------- | ---------------------------------------------------------------- |
-|PDV-P8103, photo resistor <br> <img src="../lightsensor.png" width="250">| needed a through hole component for easier application and meets the same needs as the other light sensors listed|
-|WSU120-0700 AC DC, adapter <br> <img src="../plugin2.png" width="250">   | Provides sufficient voltage to meet the circuits 9V requirement|  
+| Final Choice | Explanation |
+| --- | --- |
+| PDV-P8103, photo resistor <br> <img src="https://raw.githubusercontent.com/dahwil06-svg/dahwil06-svg_EGR304_F26.github.io/main/docs/02-Component-Selection/lightsensor.png" width="250"> | Needed a through-hole component for easier application and meets the same needs as the other light sensors listed |
+| WSU120-0700 AC/DC adapter <br> <img src="https://raw.githubusercontent.com/dahwil06-svg/dahwil06-svg_EGR304_F26.github.io/main/docs/02-Component-Selection/plugin2.png" width="250"> | Provides sufficient voltage to meet the circuit's 9 V requirement |
